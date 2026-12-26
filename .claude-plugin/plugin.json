@@ -1,0 +1,10 @@
+{
+  "name": "validacao-externa-imgg",
+  "version": "1.0.0",
+  "description": "Validação Externa do IMGG 100 Pontos (Gestaopublicagov.br/MGI): lê práticas e evidências, propõe Adequação/Continuidade por requisito e redige as considerações, seguindo o Guia da Validação Externa (2026) e a Planilha Conceitual das Alíneas. Use ao validar aplicações do IMGG.",
+  "author": { "name": "Umbelino Neves" },
+  "homepage": "https://github.com/umbelinoneves-adm/validacao-externa-imgg",
+  "repository": "https://github.com/umbelinoneves-adm/validacao-externa-imgg",
+  "license": "CC-BY-4.0",
+  "keywords": ["imgg", "gestaopublicagov", "validacao-externa", "governanca", "gestao-publica"]
+}

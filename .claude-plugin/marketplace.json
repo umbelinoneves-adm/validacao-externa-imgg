@@ -1,0 +1,11 @@
+{
+  "name": "imgg-validacao",
+  "owner": { "name": "Umbelino Neves" },
+  "plugins": [
+    {
+      "name": "validacao-externa-imgg",
+      "source": "./",
+      "description": "Apoio à Validação Externa do IMGG 100 Pontos (Gestaopublicagov.br), seguindo o Guia da Validação Externa (2026)."
+    }
+  ]
+}
