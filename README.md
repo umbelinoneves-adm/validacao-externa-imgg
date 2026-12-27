@@ -46,6 +46,8 @@ agentes/validacao-externa-imgg/    versão para qualquer agente
   SKILL.md                         instruções da skill (fluxo, roteiro, modelos de considerações)
   references/alineas.md            ficha de cada alínea (Critérios 1 a 7)
   scripts/triagem_evidencias.py    triagem automática de evidências (PDF, DOCX, XLSX)
+dist/validacao-externa-imgg-agentes.zip  pacote para o Copilot (SKILL.md na raiz)
+empacotar.sh                       gera o pacote de dist/
 ```
 
 ## Instalação
@@ -70,7 +72,7 @@ Os recursos de skills mudam rápido e dependem do plano, da licença e das permi
 
 ### Microsoft 365 Copilot (Cowork) e Copilot Studio
 
-1. Baixe o pacote pronto [validacao-externa-imgg-agentes.zip](https://github.com/umbelinoneves-adm/validacao-externa-imgg/releases/latest/download/validacao-externa-imgg-agentes.zip). Ele já vem com o `SKILL.md` na raiz, como o Copilot exige.
+1. Baixe o pacote pronto [validacao-externa-imgg-agentes.zip](https://github.com/umbelinoneves-adm/validacao-externa-imgg/raw/main/dist/validacao-externa-imgg-agentes.zip). Ele já vem com o `SKILL.md` na raiz, como o Copilot exige.
 2. **Microsoft 365 Copilot (Cowork):** envie o `.zip` como skill personalizada. O Cowork exige licença do Microsoft 365 Copilot e precisa ser habilitado pelo administrador da organização.
 3. **Copilot Studio:** abra o agente e adicione o `.zip` na área de skills. No Copilot Studio, a skill fica ligada a esse agente.
 
@@ -124,7 +126,7 @@ O Guia proíbe guardar ou divulgar informações e documentos do órgão validad
 
 ## Contribuições
 
-Sugestões de melhoria são bem-vindas por issue ou pull request, sempre sem dados de validações reais. Ao alterar `references/alineas.md` ou o script de triagem, altere as duas pastas (`skills/` e `agentes/`).
+Sugestões de melhoria são bem-vindas por issue ou pull request, sempre sem dados de validações reais. Ao alterar `references/alineas.md` ou o script de triagem, altere as duas pastas (`skills/` e `agentes/`). Depois de mudar a pasta `agentes/`, rode `./empacotar.sh` para atualizar o `.zip` em `dist/`.
 
 ## Autoria e licença
 
